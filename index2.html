@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Tree</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 50px 0;
+      font-family: "Times New Roman", serif;
+    }
+
+    .box {
+      width: 400px;
+      margin: 0 auto;
+      background: #eee7dd;
+      padding: 20px 30px;
+    }
+
+    ul {
+      list-style-type: none;
+      padding-left: 20px;
+    }
+
+    li {
+      cursor: pointer;
+      font-size: 22px;
+      margin: 5px 0;
+    }
+
+    li:hover {
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+<div class="box">
+
+<ul id="tree">
+  <li>
+    This PC
+    <ul>
+      <li>
+        Local Disk (C:)
+        <ul>
+          <li>Program Files</li>
+          <li>Users</li>
+          <li>Windows</li>
+        </ul>
+      </li>
+
+      <li>
+        Local Disk (D:)
+        <ul>
+          <li>New Folder 1</li>
+          <li>New Folder 2</li>
+          <li>New Folder 3</li>
+        </ul>
+      </li>
+
+      <li>Local Disk (E:)</li>
+    </ul>
+  </li>
+</ul>
+
+</div>
+
+<script src="script2.js"></script>
+
+</body>
+</html>
